@@ -1,0 +1,19 @@
+# Environment folders (venv and conda)
+/venv/
+/miniconda3/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# IDE and OS specific files
+.vscode/
+.ipynb_checkpoints/
+.DS_Store
+
+# Large data, downloaded images, and generated outputs
+# These should not be in version control.
+/dataset/
+/images/
+/output/
+*.npz
